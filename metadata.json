@@ -1,0 +1,6 @@
+{
+  "name": "Jarvis AI",
+  "description": "Advanced futuristic AI assistant powered by Gemini",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
